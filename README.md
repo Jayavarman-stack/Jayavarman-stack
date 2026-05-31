@@ -1,15 +1,51 @@
+
+
 <div align="center">
- 
+
   <!-- Animated Typing Header -->
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=20C20E&background=00000000&center=true&vCenter=true&width=435&lines=Hi+there!+%F0%9F%91%8B+I'm+jayavarman;wep+designing+MERN+Stack;UI%2FUX+Designer" alt="Typing SVG" />
 
   <!-- Profile Views Badge with Custom Style -->
   <p>
     <img src="https://komarev.com/ghpvc/?username=Jayavarman-stack&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Jayavarman-stack" />
+    <a href="https://github.com/jayavarman-stack?tab=followers">
+    <img src="https://img.shields.io/github/followers/jayavarman-stack?style=for-the-badge&color=7c3aed&labelColor=1a1a2e&label=FOLLOWERS" />
+    </a>
+    &nbsp;
+    <img src="https://img.shields.io/github/stars/jayavarman-stack?style=for-the-badge&color=a78bfa&labelColor=1a1a2e&label=STARS" />
+   &nbsp;
+</div>
   </p>
+  
 
   <!-- Intro Text -->
-  <h3>👨‍💻 About Me</h3>
+  <!-- <h3>👨‍💻 About Me</h3> -->
+  ## 👨‍💻About Me
+<div align="left">
+
+  ```python
+class Jayavarman:
+    def __init__(self):
+        self.name       = "Jayavarman J"
+        self.role       = "B.E. Computer Science & Engineering Student"
+        self.college    = "Kalaignarkarunanidhi Institute of Technology"
+        self.location   = "Coimbatore, Tamil Nadu, India 🇮🇳"
+        self.cgpa       = 7.21
+        self.email      = "saravananjayavarman07@gmail.com"
+        self.languages  = ["Tamil", "English"]
+        self.interests  = ["Full Stack Dev", "AI", "UI/UX Design", "Frontend"]
+
+    def currently(self):
+        return {
+            "learning"  : ["React.js", "AI tools", "php"],
+            "building"  : ["AI-powered web apps", "UI/UX prototypes"],
+            "open_to"   : ["Internships", "Open Source", "Collaborations"]
+        }
+
+me = Jayavarman()
+print(me.career_goal())
+```
+</div>
 
 </div>
 
